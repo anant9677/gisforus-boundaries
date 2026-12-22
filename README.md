@@ -15,7 +15,8 @@ IN/<STATE>/adm3.geojson            # tehsils (whole state)
 IN/<STATE>/adm4/<district>.geojson # villages, one file per district
 ```
 Feature id scheme: `A2:IN:<ST>:<district>`, `A3:IN:<ST>:<district>:<tehsil>`,
-`A4:IN:<ST>:<district>:<village-code>`; each carries `name`, `name_hi`, `parent`.
+`A4:IN:<ST>:<district>:<tehsil>:<village-code>`; each carries `name`, `name_hi`, `parent`.
+Villages (ADM4) are scoped to their tehsil.
 
 ## Sources & licences
 - **All states except Sikkim** — Local Government Directory (LGD) village boundaries,
