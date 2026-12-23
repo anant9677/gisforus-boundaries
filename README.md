@@ -5,6 +5,15 @@ served per-file via jsDelivr. State (ADM1) and country (ADM0) layers ship inside
 this repo holds the deeper levels fetched on demand and cached on device.
 
 ## Coverage
+28 Indian states/UTs down to village level, plus **district (ADM2) for 178 countries worldwide**.
+ADM2 = district · ADM3 = sub-district/tehsil · ADM4 = village.
+
+### Sources & licences
+- **India** deep levels (district/tehsil/village): LGD 2024 via ramSeraph/indian_admin_boundaries (CC0); Sikkim from DataMeet (ODbL).
+- **World** district level (ADM2): **geoBoundaries gbOpen (CC BY 4.0)** — attribute geoBoundaries. Districts are assigned to the app's bundled admin-1 provinces by geometry.
+
+### Old coverage note (superseded below)
+
 28 Indian states / UTs, down to village level where available.
 ADM2 = district · ADM3 = sub-district/tehsil · ADM4 = village.
 
